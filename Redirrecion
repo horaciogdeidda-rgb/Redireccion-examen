@@ -1,0 +1,39 @@
+https://sites.google.com/view/pago-examen-avsec
+```)  
+
+---
+
+### 🧩 PASO 2 — Editá el link de pago de Mercado Pago  
+1. Ingresá a tu cuenta de **Mercado Pago** → [https://www.mercadopago.com.ar](https://www.mercadopago.com.ar)  
+2. Entrá a **“Tus links de pago”**.  
+3. Buscá el link del examen y hacé clic en los **tres puntos → Editar**.  
+4. En la **descripción del producto o instrucciones**, agregá un texto como este:
+
+   > Una vez completado el pago, hacé clic en **“Volver al sitio del vendedor”** para acceder al examen.  
+
+   (Esa opción aparece automáticamente después del pago.)
+
+5. En el campo “**URL del vendedor**” o “**Sitio web**” (si aparece), pegá **la URL de tu Google Sites** que hiciste recién.
+
+---
+
+### 🧩 PASO 3 — Probá el flujo completo
+Para probarlo sin pagar dinero real:
+1. Entrá al link de Mercado Pago desde otra cuenta o navegador.
+2. Simulá el proceso hasta la pantalla final (no hace falta pagar todavía).
+3. Verificá que, al final, aparezca el botón **“Volver al sitio del vendedor”** → si lo presionás, debe abrir tu página de Google Sites.
+4. Esa página debería mostrar el mensaje de “Pago recibido” y redirigir automáticamente al **Google Form del examen**.
+
+---
+
+### ⚙️ Resultado final:
+💳 Usuario paga →  
+🟢 Ve el mensaje de pago aprobado →  
+🔁 Hace clic en “Volver al sitio del vendedor” →  
+🌐 Tu página de Google Sites se abre →  
+➡️ Automáticamente lo lleva al **examen de Google Forms**.  
+
+---
+
+¿Querés que te ayude a verificar si tu link de pago está configurado correctamente (por ejemplo, revisar si mostrará la opción “Volver al sitio del vendedor”)?  
+Si me pasás el link de Mercado Pago (el formato `https://mpago.la/...`), te confirmo cómo quedaría el flujo exacto.
